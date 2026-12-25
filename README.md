@@ -58,6 +58,11 @@ works, and `707827135` (Android 9.0+) does not. The size is a good hint: about 2
 ## Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/taqee/facebook-color-fix/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Facebook**](PATCHES.md#facebook-comfacebookkatana) | 1 | `589.0.0.103.55` | [`com.facebook.katana`](https://play.google.com/store/apps/details?id=com.facebook.katana) |
 <!-- PATCHES_END -->
 
 ## Building
