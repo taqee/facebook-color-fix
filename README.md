@@ -55,12 +55,12 @@ and the patch stops with an error that says so.
 For 589.0.0.103.55 on APKMirror, the arm64-v8a bundle with version code `707827143` (Android 11+)
 works, and `707827135` (Android 9.0+) does not. The size is a good hint: about 220 MB against 88 MB.
 
-## Patches list
+## Patches lists
 
 <!-- PATCHES_START -->
 > **[v1.0.0](https://github.com/taqee/facebook-color-fix/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-| # | App | Patches | Version | Package |
+| # | App | Patches | Version | Package | 
 |---|---|---|---|---|
 | 1 | [**Facebook**](PATCHES.md#facebook-comfacebookkatana) | 1 | `589.0.0.103.55` | [`com.facebook.katana`](https://play.google.com/store/apps/details?id=com.facebook.katana) |
 <!-- PATCHES_END -->
