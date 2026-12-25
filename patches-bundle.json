@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-25T21:52:32",
+  "description": "## 1.0.0 (2026-12-25)\n\n### ✨ New Features\n\n* Add patch that fixes washed out videos in Facebook ([aa4164d](https://github.com/taqee/facebook-color-fix/commit/aa4164d26050373584922bfbdf73ca390c9d3326))\n\n### 🐛 Bug Fixes\n\n* Include gradle.properties so releases can be built ([3f89ac5](https://github.com/taqee/facebook-color-fix/commit/3f89ac58d1520999146c127583674ed7aab8d2f3))",
+  "download_url": "https://github.com/taqee/facebook-color-fix/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0"
 }
