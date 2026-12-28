@@ -46,6 +46,12 @@ Measured with `adb shell dumpsys SurfaceFlinger` on the same phone:
 
 If Facebook came preinstalled as a system app, the patched app may not install over it.
 
+## Also in Hushfacebook
+
+[Hushfacebook](https://github.com/SysAdminDoc/HushFacebook) has added its own version of this fix, a switch
+called **Fix pale AV1 videos** that is on by default. It is planned for the release after 0.29.0. Once you use
+a release that includes it, you do not need this patch as well.
+
 ## Which Facebook file to use
 
 Facebook is published in two forms. Only the one with `classes2.dex` and higher can be patched.
